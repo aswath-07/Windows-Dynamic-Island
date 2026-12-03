@@ -1,1 +1,26 @@
+<CodeBlock language="gitignore" editable>
+# Python virtual environment
 .venv/
+venv/
+
+Python cache
+pycache/
+*.py[cod]
+PyInstaller output
+build/
+dist/
+*.spec
+Local settings and temporary files
+*.log
+.lock
+.env
+.env.
+!.env.example
+Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Generated audio
+timer_alert.wav
+</CodeBlock>
